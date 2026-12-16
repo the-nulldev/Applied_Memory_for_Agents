@@ -58,7 +58,6 @@ def get_new_thread():
 
     with conn.cursor() as cur:
         cur.execute("INSERT INTO threads (id) VALUES (%s)", (thread_id,))
-    conn.commit()
     return thread_id
 
 def load_thread(thread_id):
